@@ -1,0 +1,11 @@
+![FireShot Capture 003 - Schema - Data - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460177-f3b24380-21dc-11eb-8d7b-40f133642795.png)
+![FireShot Capture 006 - Add Table - Data - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460180-f6ad3400-21dc-11eb-8478-5961d82efb9a.png)
+![FireShot Capture 012 - Add Table - Data - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460182-f7de6100-21dc-11eb-925b-d6373f9b0fd1.png)
+![FireShot Capture 015 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460183-f876f780-21dc-11eb-9bd5-98ada9d2afae.png)
+![FireShot Capture 019 - Insert - user - Data - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460184-f90f8e00-21dc-11eb-9d85-2e8d50c9f0c8.png)
+![FireShot Capture 022 - Browse - user - Data - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460185-f9a82480-21dc-11eb-8d6b-f791ba216cb8.png)
+![FireShot Capture 025 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460186-f9a82480-21dc-11eb-9fdb-72a1a0c6003f.png)
+<img width="1439" alt="FireShot Capture 025-1 - API Explorer - Hasura - localhost" src="https://user-images.githubusercontent.com/5511042/98460188-fa40bb00-21dc-11eb-9969-ab9180ffc634.png">
+![FireShot Capture 030 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460189-fad95180-21dc-11eb-8057-2bef95133d2e.png)
+![FireShot Capture 033 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460190-fad95180-21dc-11eb-958d-68e4d3fc3a5a.png)
+![FireShot Capture 036 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98460191-fb71e800-21dc-11eb-9346-445e57d01f9b.png)
