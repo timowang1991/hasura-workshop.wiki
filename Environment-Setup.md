@@ -11,6 +11,8 @@ $ docker-compose -v
 docker-compose version 1.26.2, build eefe0d31   # newer is fine
 ```
 
+<br /><br />
+
 # Install Hasura
 * git clone this repo
 ```shell
