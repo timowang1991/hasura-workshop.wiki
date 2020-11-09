@@ -29,6 +29,8 @@ docker-compose up
 * verify by opening your browser with http://localhost:8080
 ![image](https://user-images.githubusercontent.com/5511042/98459340-f1e48200-21d4-11eb-8622-eeee331e9d7d.png)
 
+<br/><br/>
+
 # Handler Server
 ```shell
 cd hasura-workshop/handlers
