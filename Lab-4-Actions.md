@@ -10,3 +10,5 @@ then start this `handler` server with the following commands
 cd hasura-workshop/handlers
 docker-compose up
 ```
+
+![FireShot Capture 084 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98497224-5f98b880-227e-11eb-85c5-213d589eb1fa.png)
