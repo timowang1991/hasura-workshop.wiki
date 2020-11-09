@@ -1,6 +1,7 @@
-![FireShot Capture 042 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98496334-69b9b780-227c-11eb-8a6f-26c6deeb2d75.png)
-![FireShot Capture 047 - Add Action - Actions - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98496336-6aeae480-227c-11eb-808d-a259814127c7.png)
-![FireShot Capture 067 - Codegen - InsertUserOne - Actions - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98496399-88b84980-227c-11eb-9148-3ddfdf5b7626.png)
+![FireShot Capture 070 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98496991-df725300-227d-11eb-8635-f42ad1ddda00.png)
+![FireShot Capture 073 - Add Action - Actions - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98496997-e39e7080-227d-11eb-8ffe-22f1d0c619ff.png)
+![FireShot Capture 076 - Codegen - insertUserOne - Actions - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98496999-e4370700-227d-11eb-9cbe-9b07e4f9c4ab.png)
+![FireShot Capture 081 - API Explorer - Hasura - localhost](https://user-images.githubusercontent.com/5511042/98497002-e4cf9d80-227d-11eb-9f7d-9360c8ec4db2.png)
 <img width="1440" alt="Screen Shot 2020-11-09 at 11 08 13 AM" src="https://user-images.githubusercontent.com/5511042/98496351-6e7e6b80-227c-11eb-853e-7f63e1bee877.png">
 <img width="1440" alt="Screen Shot 2020-11-09 at 11 09 36 AM" src="https://user-images.githubusercontent.com/5511042/98496356-71795c00-227c-11eb-8a31-091a457b5091.png">
 
